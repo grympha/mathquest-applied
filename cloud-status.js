@@ -1,5 +1,5 @@
 import {mountCloudStatus} from './cloud-status-controller.js';
-mountCloudStatus();
+mountCloudStatus({confirmLeave:()=>window.dispatchEvent(new CustomEvent('mathquest-before-leave',{cancelable:true}))});
 const menu=document.getElementById('account-menu'),toggle=document.getElementById('account-toggle'),label=document.getElementById('account-label'),panel=document.getElementById('beyond-cloud-controls');
 if(menu&&toggle&&label&&panel){
  const refresh=()=>{const ms=document.documentElement.lang==='ms';label.textContent=ms?'Akaun':'Account';toggle.setAttribute('aria-label',ms?'Akaun dan tetapan':'Account and settings');menu.dataset.tone=panel.dataset.tone||'neutral'};

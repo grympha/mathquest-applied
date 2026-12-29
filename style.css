@@ -4,3 +4,11 @@
 .brand{min-height:44px}
 
 .cloud-strip{max-width:1104px;margin:0 auto 14px;padding:12px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;background:#19373a;border:1px solid #476c69;border-radius:12px}.cloud-strip>div{min-width:0;display:grid;gap:4px}.cloud-link{font-weight:800;color:var(--teal);min-height:44px;display:flex;align-items:center}.cloud-strip [data-sync-status]{font-size:.84rem;color:var(--muted);overflow-wrap:anywhere}.cloud-strip button{flex:none}@media(max-width:1160px){.cloud-strip{margin-inline:clamp(12px,3vw,28px)}}@media(max-width:480px){.cloud-strip{margin-inline:12px;flex-wrap:wrap}.cloud-strip button{width:100%}}
+
+/* Audit fixes: visible form boundaries, readable placeholders, keyboard focus and mobile card labels. */
+.entry input::placeholder{color:#a5babc;opacity:1}.entry input{border-color:#78999a}
+button:not(.primary):not(:disabled){border-color:#6b8c95}
+.draft-status{font-size:.86rem;color:var(--muted);line-height:1.4}.draft-status:empty{display:none}
+.feedback:focus-visible,.question-text:focus-visible,#review-title:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.result-grid .stat-box strong{overflow-wrap:anywhere}
+@media(max-width:365px){.level-grid{grid-template-columns:minmax(0,1fr)}.level-grid button{grid-template-columns:auto minmax(0,1fr);align-items:center;min-height:76px;gap:4px 10px}.level-grid .level-index{grid-row:1/3;align-self:center}.level-grid small{grid-column:2}.level-grid strong{overflow-wrap:normal}.top nav>#home{white-space:nowrap;min-width:48px}}
