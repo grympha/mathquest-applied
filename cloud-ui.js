@@ -11,7 +11,7 @@ const t=(bm,en)=>ms?bm:en, yes=(bm,en)=>confirm(t(bm,en));
 const status=(bm,en)=>{message=[bm,en];$('status').textContent=t(...message)};
 function uid(){const id=api?.user()?.uid;if(!id||id!==user?.uid)throw Error('ACCOUNT_CHANGED');return id}
 function view(){
- document.documentElement.lang=ms?'ms':'en';$('language').textContent=ms?'EN':'BM';$('language').setAttribute('aria-label',ms?'Switch to English':'Tukar ke Bahasa Melayu');
+ document.documentElement.lang=ms?'ms':'en';$('feedback-link').href='./feedback.html?lang='+(ms?'ms':'en');$('language').textContent=ms?'EN':'BM';$('language').setAttribute('aria-label',ms?'Switch to English':'Tukar ke Bahasa Melayu');
  for(const node of document.querySelectorAll('[data-ms][data-en]'))node.textContent=t(node.dataset.ms,node.dataset.en);
  $('status').textContent=t(...message);const logged=!!user,id=user?.uid,local=logged&&hasProgress(slot(id)),guest=hasProgress(slot(null)),cloud=known&&!!remote;
  const m=cloudActions({logged,local,guest,remote:cloud});
