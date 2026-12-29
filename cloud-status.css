@@ -19,3 +19,5 @@
 @media(max-width:560px){.account-toggle{min-width:44px;min-height:48px;padding:8px;gap:4px}.account-label,.account-chevron{display:none}.account-icon{width:20px;height:20px}.account-indicator{width:6px;height:6px}}
 @media(max-width:390px){.top nav{gap:4px}.top nav>#home{max-width:68px;min-width:50px;white-space:normal;overflow-wrap:anywhere;font-size:.75rem;padding:6px}.top nav>#language{min-width:44px;padding:6px}.top .brand{gap:5px;font-size:.84rem}.top .brandmark{width:34px;height:34px;font-size:20px}.top .brand strong{font-size:.6rem;letter-spacing:.12em}}
 @media(prefers-reduced-motion:reduce){.account-chevron{transition:none}}
+
+@media(max-width:390px){.account-menu[open]>#beyond-cloud-controls,.account-menu #beyond-cloud-controls.beyond-status-v2{width:min(350px,calc(100vw - 42px))}}
