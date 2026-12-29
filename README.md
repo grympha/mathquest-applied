@@ -1,3 +1,3 @@
 # MathQuest Applied
 
-Practical Mathematics for adult learners (18+), by Beyond Games.
+Practical mathematics designed exclusively for learners aged 18 and over, by Beyond Games.
