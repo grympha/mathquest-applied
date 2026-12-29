@@ -4,3 +4,18 @@
 
 :root{--bs-bg:#19373a;--bs-panel:#10272b;--bs-line:#476c69;--bs-ink:#edf3f1;--bs-muted:#acc0c1;--bs-accent:#7ddcc5;--bs-success:#7ddcc5;--bs-pending:#f1ca86;--bs-warning:#ffc0a9}
 #beyond-cloud-controls.beyond-status-v2{width:min(1104px,calc(100% - clamp(24px,6vw,56px)));max-width:1104px;margin:0 auto 14px}
+
+/* Account and settings disclosure is a header overlay, never an in-flow banner. */
+.top nav{min-width:0;flex:none}.account-menu{position:relative;flex:none;z-index:30}
+.account-toggle{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;padding:10px 12px;border:1px solid var(--edge);border-radius:10px;background:#19373a;color:var(--teal);font-size:.88rem;font-weight:800;line-height:1.25;cursor:pointer;list-style:none;white-space:nowrap}
+.account-toggle::-webkit-details-marker{display:none}.account-toggle::marker{content:''}.account-toggle:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.account-toggle:hover,.account-menu[open] .account-toggle{border-color:var(--teal);background:#22474a}
+.account-icon{width:20px;height:20px;flex:none}.account-chevron{width:12px;height:12px;flex:none;transition:transform .15s ease}.account-menu[open] .account-chevron{transform:rotate(180deg)}.account-indicator{width:7px;height:7px;flex:none;border-radius:50%;background:var(--muted)}.account-menu[data-tone="success"] .account-indicator{background:var(--bs-success)}.account-menu[data-tone="pending"] .account-indicator{background:var(--bs-pending)}.account-menu[data-tone="warning"] .account-indicator{background:var(--bs-warning)}
+.account-menu:not([open])>#beyond-cloud-controls{display:none!important}
+.account-menu[open]>#beyond-cloud-controls{position:absolute;top:calc(100% + 8px);right:0;z-index:40;display:grid!important;grid-template-columns:minmax(0,1fr);width:min(350px,calc(100vw - 24px));max-width:none;margin:0;padding:14px;gap:13px;border:1px solid #5b817a;background:#142b34;color:var(--ink);box-shadow:0 14px 40px #07191dcc;box-sizing:border-box;border-radius:12px;min-width:0;text-align:left}
+.account-menu #beyond-cloud-controls.beyond-status-v2{width:min(350px,calc(100vw - 24px));max-width:none;margin:0}
+.account-menu .beyond-status-copy{min-width:0}.account-menu .beyond-status-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;width:100%}
+.account-menu .beyond-status-link,.account-menu .beyond-status-sync,.account-menu #beyond-cloud-controls>a,.account-menu #beyond-cloud-controls>button{width:100%;min-height:44px;min-width:0;box-sizing:border-box;overflow-wrap:anywhere;padding:10px 12px;text-align:center;font-size:.88rem}
+@media(max-width:560px){.account-toggle{min-width:44px;min-height:48px;padding:8px;gap:4px}.account-label,.account-chevron{display:none}.account-icon{width:20px;height:20px}.account-indicator{width:6px;height:6px}}
+@media(max-width:390px){.top nav{gap:4px}.top nav>#home{max-width:68px;min-width:50px;white-space:normal;overflow-wrap:anywhere;font-size:.75rem;padding:6px}.top nav>#language{min-width:44px;padding:6px}.top .brand{gap:5px;font-size:.84rem}.top .brandmark{width:34px;height:34px;font-size:20px}.top .brand strong{font-size:.6rem;letter-spacing:.12em}}
+@media(prefers-reduced-motion:reduce){.account-chevron{transition:none}}
